@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;             
+}
+
+body {
+    background-color: #121214;
+}
+
+.main-header {
+  background-color: #0D0D0D;
+  padding: 40px 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+
+.busca {
+  width: 100%;
+  max-width: 1216px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+
+.input-search {
+  width: 100%;
+  background-color: #202024;
+  color: #AFAFBB;
+  padding: 16px 24px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.input-search::placeholder {
+  color: #AFAFBB;
+  
+
+}
+
+.input-search:focus {
+  outline: none;
+  border-color: #C4533C;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    margin-top: 80px;
+    margin-boton: 80px;
+    gap: 40px;
+    max-whidth: 1216px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: inter, sans-serif;
+    
+}
+
+.cards > div {
+    background-color: #17171A;
+    border 2px solid #252529;
+    border-radius: 8px;
+    padding: 40px;
+    
+}
+
+.card-active {
+   border: 2px solid #E07B67;
+}
+
+.card-header {
+    display: flex;
+    justfy-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    whidth: 100%;
+}
+
+.card-header p {
+    color: #E07b67;
+    font-size: 16px;
+}
+
+.icon-heart-active,
+.icon-heart {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.cards strong, p {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .cards {
+        max-width: 600px;
+        padding: 0 16px;
+    }
+    .cards > div {
+        padding: 24px;
+    }
+}
+
